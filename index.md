@@ -1,17 +1,25 @@
 # Pocket Mania: Privacy Policy
 
-Last updated: 24 November 2026
+Last updated: 29 December 2026
 
 Pocket Mania is a racing game for iPhone. This policy says what the app does
 with your data.
 
 ## What we collect
 
-Pocket Mania has no accounts of its own, no ads, no analytics, no tracking
-and no crash reporting. We run no servers. Online play uses Apple's Game
-Center and Apple's iCloud (CloudKit), and only when you are signed in to
-Game Center on your iPhone. If you are not, or you decline, the game plays
-offline and sends nothing.
+Pocket Mania has no accounts of its own, no ads, no tracking and no crash
+reporting. Online play uses Apple's Game Center and Apple's iCloud
+(CloudKit), and only when you are signed in to Game Center on your iPhone.
+If you are not, or you decline, the game plays offline and sends nothing
+but the share counts below.
+
+**Share counts**: when you send a challenge link or a replay video, or start
+a race from a challenge link, the app tells our website
+(playpocketmania.com, hosted by Cloudflare) that this happened. It sends only
+the name of the event, such as "share". We keep one total per event per day:
+no player, no phone, no link and no IP address. Our challenge page counts
+opened links and tapped buttons in the same way. As with any website,
+Cloudflare handles your IP address to deliver the request.
 
 When you are signed in, the app sends:
 
@@ -113,10 +121,18 @@ read your photos.
 Challenge a friend on the finish screen opens the iPhone's share sheet with a link to
 the run you just drove; you choose who gets it. The link carries the ghost's
 random id and, for the page that opens it on a phone without the game, the
-track's name, your nickname and your time, all after the "#", which browsers
-never send to a server: our ghost page
-(https://n1mda.github.io/pocketmania-privacy/g/) reads it in the browser only,
-stores nothing and sends nothing; its buttons open the game or the App Store.
+track's name, your nickname and your time. These are part of the link's
+address, so our website (https://playpocketmania.com/g/) receives them when
+someone opens the link or a chat app makes its preview. The page uses them to
+show the time to beat. We do not store them. Links from older versions of
+the game keep them after the "#", which browsers never send to a server.
+
+If you tap the App Store button on that page, it copies the challenge link.
+The first time you open the game after installing it, the game checks
+whether a web address is on your clipboard. If one is, iOS asks you whether
+the game may paste. If you allow it and it is a challenge link, that race
+opens and the game clears the link from the clipboard. The game keeps and
+sends nothing else from the clipboard, and it checks only once.
 
 ## Track links
 
